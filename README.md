@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hey there!  👋
 
-<!--
-**benfiola/benfiola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This used to be where I hosted my personal projects.  As many others have done, I, have migrated my code to a self-hosted [Forgejo](https://forgejo.org/) instance where I do my development.
 
-Here are some ideas to get you started:
+Regarding the projects that were hosted here:
+* If I was the only consumer, I deleted the repositories.
+* If I believe there were other consumers, I've archived them but have left them publicly accessible.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Future projects worth sharing will likely get mirrored over here, somehow. For better or for worse, I haven't run into this problem yet. 😆
+
+Until then, it's been a pleasure!
+
+Ben
